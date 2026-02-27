@@ -1,0 +1,5 @@
+{
+  "name": "VogueAI - Fashion Assistant",
+  "description": "AI-powered fashion assistant suggesting clothes based on wear, weather, and gender preferences with integrated cart, checkout, and customer support.",
+  "requestFramePermissions": []
+}
